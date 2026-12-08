@@ -3,7 +3,7 @@
 //
 // Why this line: it is a deadpan performance review from the plant itself,
 // not a plea for water. Three beats pace the joke — the watering is a rumor,
-// the light is a parking spot, and the human is shocked by the one thing
+// the light is a parking spot, and the human gasps at the one thing
 // the plant warned about by dropping a leaf. "Two stars" is the plant's
 // rating of its human, and "Would not photosynthesize again" closes the
 // review in the plant's own voice, in its own terms. Plant voice first,
@@ -11,7 +11,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "Performance review: waters me like a rumor, parks me in a corner for the light, then acts shocked when I drop a leaf. Two stars. Would not photosynthesize again.";
+  "Performance review: waters me like a rumor, parks me in a corner for the light, then gasps when I drop a leaf. Two stars. Would not photosynthesize again.";
 
 // Defensive guard: the gate rejects entries outside 1–199 chars, so fail
 // loudly here instead of submitting bad output.
